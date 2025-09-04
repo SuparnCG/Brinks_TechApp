@@ -16,7 +16,30 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+ # Brinks_TechApp
+
+ A React Native Expo app starter for Brinks Tech team.
+
+ ## Getting Started
+
+ 1. Install dependencies:
+    ```sh
+    npm install
+    ```
+ 2. Start the development server:
+    ```sh
+    npx expo start
+    ```
+ 3. Scan the QR code with Expo Go app or run on emulator.
+
+ ## Features
+ - Splash screen matching Brinks Tech design
+ - Ready for team collaboration
+
+ ## Next Steps
+ - Add more screens in `app/`
+ - Update assets in `assets/images/`
+ - Push to GitHub and share with your team
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
 - [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
